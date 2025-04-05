@@ -13,6 +13,7 @@ Key operations provided by the heapq module:
 
 `heapq.nsmallest(n, iterable, key=None):` Returns a list with the n smallest elements from the dataset.
 
+```
 import heapq
 
 # Create an empty heap (represented as a list)
@@ -35,7 +36,7 @@ my_list = [5, 2, 8, 1, 9, 4]
 heapq.heapify(my_list)
 print(my_list)  # Output: [1, 2, 4, 5, 9, 8]
 ***
-
+```
 
 Time Complexity
 heappush and heappop have a time complexity of O(log n), where n is the number of elements in the heap.
