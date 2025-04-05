@@ -13,7 +13,8 @@ Key operations provided by the heapq module:
 
 `heapq.nsmallest(n, iterable, key=None):` Returns a list with the n smallest elements from the dataset.
 
-```
+### Basic Usage
+```Python
 import heapq
 
 # Create an empty heap (represented as a list)
