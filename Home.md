@@ -1,8 +1,10 @@
 Welcome to the LeetCode Heero Grind75 wiki!
 
 ## Table of Contents
-* Item
-> * Item2
+* Data Structures
+> * Binary Tree
+> * Hash Set
+> * Heap
 * Item3
 
 ## Item
