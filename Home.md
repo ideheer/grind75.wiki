@@ -3,7 +3,7 @@ Welcome to the LeetCode Heero Grind75 wiki!
 ## Table of Contents
 * Data Structures
 > * Binary Tree
-> * Hash Set
+> * [Hash Set](https://github.com/ideheer/grind75/wiki/Binary-Trees)
 > * Heap
 * Item3
 
